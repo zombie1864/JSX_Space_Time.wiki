@@ -1,7 +1,7 @@
 ## Database Table Using PostGreSQL 
 - The Schema is created using Ruby on Rails MVC framework with PostGreSQL 
 
-| column_name | data_type | description | conditions |
+| **column_name** | **data_type** | **description** | **conditions** |
 |-------------|-----------|-------------|-------------|
 |   `id`      |  Integer  |   Primary key   |   null: false   |
 | `first_name`       | String    | user first namemail  |   null: false   |
